@@ -1,0 +1,67 @@
+# ---- .NET / Visual Studio ----
+bin/
+obj/
+out/
+
+# ---- Distribution / Publish artifacts ----
+publish/
+dist/
+releases/
+
+# ---- Claude / dev tooling local files ----
+.claude/
+*.user
+*.suo
+*.userprefs
+*.userosscache
+*.sln.docstates
+*.cache
+.vs/
+.vscode/
+.idea/
+
+# ---- Build artifacts ----
+*.pdb
+*.exe
+*.dll
+*.log
+*.tlog
+*.lastbuildstate
+*.unsuccessfulbuild
+TestResults/
+[Dd]ebug/
+[Rr]elease/
+[Xx]64/
+[Xx]86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Bb]uild[Ll]og.*
+
+# ---- NuGet ----
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!packages/build/
+*.nuget.props
+*.nuget.targets
+
+# ---- Tooling ----
+*.coverage
+*.coveragexml
+*.opt
+*.pftt
+*.psess
+*.vsp
+*.vspx
+
+# ---- OS ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---- Local secrets ----
+appsettings.Local.json
+*.local.json

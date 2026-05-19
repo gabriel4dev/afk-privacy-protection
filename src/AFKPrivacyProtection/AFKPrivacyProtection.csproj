@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>AFKPrivacyProtection</RootNamespace>
+    <AssemblyName>AFKPrivacyProtection</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Platforms>AnyCPU;x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <!-- WFAC010 sugiere migrar DPI de manifest a proyecto, pero el
+         manifest es la fuente correcta para WPF Per-Monitor v2. -->
+    <NoWarn>$(NoWarn);WFAC010</NoWarn>
+
+    <!-- Metadata visible en Explorer y "Programas instalados" -->
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>AFK Privacy Protection</Product>
+    <Company>AFK Privacy Protection</Company>
+    <Authors>AFK Privacy Protection</Authors>
+    <Copyright>Copyright (c) 2026</Copyright>
+    <Description>Smart Overlay protection for Moonlight/Sunshine cooperative sessions. Masks blacklisted applications during AFK mode without keyboard hooks (Anti-Cheat safe).</Description>
+    <ApplicationIcon>Assets\app_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="app.manifest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\guardian.png" />
+    <Resource Include="Assets\app_logo.png" />
+    <Resource Include="Assets\app_icon.ico" />
+    <Resource Include="Assets\app_icon_protected.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Velopack" Version="0.0.1298" />
+  </ItemGroup>
+
+</Project>
